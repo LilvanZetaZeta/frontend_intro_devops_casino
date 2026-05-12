@@ -11,3 +11,4 @@ Dockerfile
 default.conf.template
 *.log
 coverage
+.env
